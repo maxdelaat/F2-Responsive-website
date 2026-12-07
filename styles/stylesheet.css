@@ -92,6 +92,11 @@ h1, h2, h3, h4, h5, h6
     color: #5BC0BE;
 }
 
+.card
+{
+    background-color: #b1b2b7;
+}
+
 #sectionAbout
 {
     display: flex;
@@ -105,8 +110,7 @@ h1, h2, h3, h4, h5, h6
 
 #sectionProjecten
 {
-    background-color: #5BC0BE;
-    min-height: 50vh;
+    min-height: 100vh;
     padding-top: 56px;
 }
 
