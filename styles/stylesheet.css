@@ -1,0 +1,375 @@
+@font-face {
+    font-family: mono;
+    src: url(../fonts/LiberationMono-Regular.ttf);
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+#list
+{
+    list-style: none;
+    margin-left: 0;
+}
+
+.buttonList a
+{
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #3A506B;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: #eef3ea;
+    -webkit-text-stroke: 1px #eef3ea;
+}
+
+.buttonList a:hover
+{
+    color: transparent;
+}
+
+.nr
+{
+    font-family: mono;
+    font-size: 14px;
+    color: #5BC0BE;
+    -webkit-text-stroke: 0;
+}
+
+body
+{
+  /* undo Bootstrap's reboot so the site keeps its original look */
+  font-family: "Times New Roman", Times, serif;
+  line-height: normal;
+  font-size: 16px;
+  background-color: #0B132B;
+  background-image:
+    linear-gradient(#ffffff0a 2px, transparent 1px),
+    linear-gradient(90deg, #ffffff0a 2px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+h1, h2, h3, h4, h5, h6
+{
+    font-weight: bold;
+    line-height: normal;
+}
+
+#stickyNav
+{
+    background-color: #0B132B;
+    border-bottom: 1px solid #3A506B;
+    transform: translateY(-100%);
+    transition: transform 0.3s;
+}
+
+#stickyNav.visible
+{
+    transform: translateY(0);
+}
+
+#stickyNav .navbar-brand
+{
+    font-family: mono;
+}
+
+#stickyNav .nav-link
+{
+    font-family: mono;
+    text-transform: uppercase;
+    color: #eef3ea;
+}
+
+#stickyNav .nav-link:hover
+{
+    color: #5BC0BE;
+}
+
+#sectionAbout
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding-top: 56px;
+    /* border: solid #ffffff;
+    padding: 8px 12px 8px; */
+}
+
+#sectionProjecten
+{
+    background-color: #5BC0BE;
+    min-height: 50vh;
+    padding-top: 56px;
+}
+
+#sectionContact
+{
+    background-color: #3A506B;
+    min-height: 50vh;
+    padding-top: 56px;
+}
+
+#sectionCv
+{
+    background-color: #1C2541;
+    min-height: 50vh;
+    padding-top: 56px;
+}
+
+    @media (max-width: 450px){ 
+
+        header
+        {
+            display: none;
+        }
+
+        #homeHeader
+        {
+            font-family: "Anton", sans-serif;
+            font-size: 70px;
+            line-height: 0.85;
+            text-transform: uppercase;
+            color: #eef3ea;
+            margin: 0;
+            margin-top: 50px;
+            
+        }
+
+        #homeP
+        {
+            font-family: mono;
+            font-size: 15px;
+            color: #5BC0BE;
+        }
+
+        .homeList
+        {
+            margin-top: 45px;
+            margin-bottom: 75px;
+        }
+
+        #rand
+        {
+            color: transparent;
+            -webkit-text-stroke: 2px #eef3ea;
+        }
+
+        /* About section */
+
+        #divAbout
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 5vh;
+            margin-bottom: 10vh;
+        }
+
+        #aboutH1
+        {
+            font-family: mono;
+            font-size: 10vh;
+            color: white;
+            margin-bottom: 0;
+           margin-top: 10px;
+        }
+
+        #spanAboutH1
+        {
+            color: transparent;
+            -webkit-text-stroke: 0.1px #ffffff;
+            margin: 0;
+        }
+
+        .spanAboutH2
+        {
+            color: white;
+            font-size: 50px;
+            font-family: mono;
+        }
+
+        .spanAboutH2a
+        {
+            color: transparent;
+            -webkit-text-stroke: 0.1px #ffffff;
+            font-size: 50px;
+            font-family: mono;
+        }
+
+        #aboutP
+        {
+            font-family: mono;
+            margin-bottom: 1vh;
+            margin-left: 1vh;
+            color: white;
+        }
+        
+        #lineAbout
+        {
+            background-color: #3A506B;
+            height: 10px;
+            background-image:
+                radial-gradient(circle at 10% 10%, #ffffff0a, transparent 50%),
+                radial-gradient(circle at 90% 90%, #5BC0BE40, transparent 90%);
+        }
+
+        #listAbout
+        {
+            margin-top: 8vh;
+            list-style: circle;
+            font-size: 25vpx;
+            font-family: mono;
+            color: white;
+        }
+
+    }
+
+    @media (min-width: 451px)
+    {
+        .textHeader
+        {
+            font-family: mono;
+            color: #3A506B;
+            -webkit-text-stroke: 0.1px #ffffff;
+        }
+
+        #headerDiv p
+        {
+            flex: 1;
+        }
+
+        #headerDiv p:nth-child(1) { text-align: left; }
+        #headerDiv p:nth-child(2) { text-align: center; }
+        #headerDiv p:nth-child(3) { text-align: right; }
+
+        .line
+        {
+            background-color: #3A506B;
+            height: 10px;
+            background-image:
+                radial-gradient(circle at 10% 10%, #ffffff0a, transparent 50%),
+                radial-gradient(circle at 90% 90%, #5BC0BE40, transparent 90%);
+        }
+
+        header
+        {
+            position: absolute;
+            top: 0;
+            left: 8px;
+            right: 8px;
+        }
+
+        #headerDiv
+        {
+            display: flex;
+            align-items: center;
+        }
+
+       #homeHeader
+        {
+            font-family: "Anton", sans-serif;
+            font-size: 110px;
+            line-height: 0.85;
+            text-transform: uppercase;
+            color: #eef3ea;
+            margin: 0;
+            margin-top: 25px;
+
+        }
+
+        #homeP
+        {
+            font-family: mono;
+            font-size: 20px;
+            color: #5BC0BE;
+        }
+
+        .buttonList
+        {
+            margin-top: 50px;
+        }
+
+        .buttonList:first-child
+        {
+            margin-top: 0;
+        }
+
+        #rand
+        {
+            color: transparent;
+            -webkit-text-stroke: 2px #eef3ea;
+        }
+
+        #sectionHome
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            gap: 60px;
+        }
+
+        #sectionHome .homeList
+        {
+            flex: 0 0 350px;
+            margin-left: 200px;
+            align-self: center;
+        }
+
+        /* About section */
+
+        #divAbout
+        {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 80px;
+            margin-top: 5vh;
+            margin-bottom: 10vh;
+        }
+
+        #aboutText
+        {
+            text-align: left;
+        }
+
+        .spanAboutH2
+        {
+            color: white;
+            font-size: 90px;
+            font-family: mono;
+        }
+
+        .spanAboutH2a
+        {
+            color: transparent;
+            -webkit-text-stroke: 0.1px #ffffff;
+            font-size: 90px;
+            font-family: mono;
+        }
+
+        #aboutP
+        {
+            font-family: mono;
+            font-size: 20px;
+            width: 600px;
+            margin-bottom: 4vh;
+            color: white;
+        }
+
+        #divAbout img
+        {
+            width: 350px;
+            height: auto;
+        }
+    }
+
