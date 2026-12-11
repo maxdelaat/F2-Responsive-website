@@ -148,6 +148,24 @@
             <h1 class="mainHeader">
                 Contact
             </h1>
+            <div id="formContact">
+                <p class="nr">Stuur me een bericht</p>
+                <div class="mb-3">
+                    <label for="naam" class="form-label">Naam</label>
+                    <input type="text" class="form-control" id="naam" name="naam" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="bericht" class="form-label">Bericht</label>
+                    <textarea class="form-control" id="bericht" name="bericht" rows="5" required></textarea>
+                </div>
+                <button type="button" class="btn contactBtn" onclick="verstuur()">Verzenden</button>
+                <p id="melding"></p>
+                <p id="mailLink">Liever zelf mailen? <a href="mailto:max.delaat2@edu-kw1c.nl">max.delaat2@edu-kw1c.nl</a></p>
+            </div>
         </section>
         <section id="sectionCv">
             <h1 class="mainHeader">
